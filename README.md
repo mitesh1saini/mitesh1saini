@@ -1,16 +1,30 @@
-## Hi there 👋
 
-<!--
-**mitesh1saini/mitesh1saini** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hi, I'm Mitesh Saini 👋
 
-Here are some ideas to get you started:
+Aspiring Frontend Developer | BCA Student
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I'm passionate about building responsive and user-friendly web applications. Currently improving my JavaScript skills and learning React.js.
+
+🛠️ Tech Stack
+- HTML5
+- CSS3
+- JavaScript
+- React.js
+- Git & GitHub
+
+🚀 Currently Learning
+- React.js
+- API Integration
+- Responsive Web Design
+- Frontend Development
+
+💻 My Goals
+- Build real-world web projects
+- Improve problem-solving skills
+- Become a professional Frontend Developer
+
+🤝 Connect With Me
+- GitHub: https://github.com/mitesh1saini
+- LinkedIn: www.linkedin.com/in/mitesh-saini-975823317
+
+⭐ Thanks for visiting my profile!
